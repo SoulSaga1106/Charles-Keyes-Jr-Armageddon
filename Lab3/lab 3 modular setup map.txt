@@ -1,0 +1,33 @@
+lab3-modular/
+├── modules/
+│   ├── alb/
+│   ├── cloudfront/
+│   ├── compute/
+│   ├── custom_domain/
+│   ├── database/
+│   ├── monitoring/
+│   ├── network/
+│   ├── security/
+│   ├── waf/
+│   └── tgw/                # new
+├── tokyo/
+│   ├── 00-versions.tf
+│   ├── 01-providers.tf
+│   ├── 02-variables.tf
+│   ├── 03-locals.tf
+│   ├── 04-main.tf
+│   ├── 05-outputs.tf
+│   ├── 06-route53.tf
+│   ├── 07-tgw.tf
+│   └── 08-routes.tf
+├── saopaulo/
+│   ├── 00-versions.tf
+│   ├── 01-providers.tf
+│   ├── 02-variables.tf
+│   ├── 03-locals.tf
+│   ├── 04-main.tf
+│   ├── 05-outputs.tf
+│   ├── data.tf            # reads Tokyo outputs
+│   ├── 07-tgw.tf
+│   └── 08-routes.tf
+└── python/

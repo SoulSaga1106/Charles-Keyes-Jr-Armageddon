@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 194
+Connection: keep-alive
+Date: Sun, 15 Mar 2026 21:18:38 GMT
+Accept-Ranges: bytes
+Server: nginx/1.28.2
+Last-Modified: Sun, 15 Mar 2026 20:49:09 GMT
+ETag: "69b71b45-c2"
+X-Cache: Miss from cloudfront
+Via: 1.1 861623a931d61290db062b16ed65d79e.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: PHL51-P3
+X-Amz-Cf-Id: Uj0yzOiqd4j4qnke-07K4wJ8poyRAtpeBi787CcLFV_hgVy8IvviEA==
+

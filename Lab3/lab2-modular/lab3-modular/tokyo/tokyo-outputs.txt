@@ -1,0 +1,7 @@
+tokyo_private_app_route_table_id = "rtb-04693dad9b91cbbd8"
+tokyo_private_db_route_table_id = "rtb-01cec55badffaba3e"
+tokyo_tgw_attachment_id = "tgw-attach-0b7e736586347fe8d"
+tokyo_tgw_id = "tgw-0508640c7fd8aa9df"
+tokyo_to_saopaulo_peering_attachment_id = "tgw-attach-029796a8df44d5689"
+tokyo_vpc_cidr = "10.42.0.0/16"
+tokyo_vpc_id = "vpc-031093fedf5d7d2d6"

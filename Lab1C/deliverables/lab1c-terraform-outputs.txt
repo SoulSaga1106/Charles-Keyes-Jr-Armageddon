@@ -1,0 +1,14 @@
+lab_ec2_public_dns = "ec2-100-52-215-88.compute-1.amazonaws.com"
+lab_ec2_public_ip = "100.52.215.88"
+lab_rds_endpoint = "lochearn-mysql.cedokysgcrdu.us-east-1.rds.amazonaws.com"
+lab_secret_arn = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv"
+lab_secret_name = "lab/rds/mysql"
+lochearn_private_subnet_ids = [
+  "subnet-04d6763b504cb2250",
+  "subnet-0062715522d3c3eb1",
+]
+lochearn_public_subnet_ids = [
+  "subnet-0af68fdfe99dead83",
+  "subnet-0147b36939830a1c1",
+]
+lochearn_vpc_id = "vpc-003919c5b6e3ad6a2"

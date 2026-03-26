@@ -1,0 +1,62 @@
+aws_cloudwatch_log_group.lochearn_app_lg01: Refreshing state... [id=/lab/lochearn/app]
+aws_iam_role.lochearn_ec2_role01: Refreshing state... [id=lochearn-ec2-role01]
+aws_ssm_parameter.lochearn_db_name: Refreshing state... [id=/lab/db/name]
+aws_ssm_parameter.lochearn_db_user: Refreshing state... [id=/lab/db/username]
+aws_eip.lochearn_nat_eip01: Refreshing state... [id=eipalloc-036db2c6d32adf039]
+aws_vpc.lochearn_vpc01: Refreshing state... [id=vpc-003919c5b6e3ad6a2]
+aws_sns_topic.lochearn_incident_topic01: Refreshing state... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic]
+aws_secretsmanager_secret.lochearn_db_secret01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv]
+aws_iam_policy.lochearn_secrets_read_policy01: Refreshing state... [id=arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_sns_topic_subscription.lochearn_incident_email01: Refreshing state... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783]
+aws_cloudwatch_metric_alarm.lochearn_db_conn_errors_alarm01: Refreshing state... [id=lochearn-db-connection-failure]
+aws_iam_policy.lochearn_observability_policy01: Refreshing state... [id=arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_iam_instance_profile.lochearn_instance_profile01: Refreshing state... [id=lochearn-instance-profile01]
+aws_iam_role_policy_attachment.lochearn_ec2_ssm_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+aws_iam_role_policy_attachment.lochearn_ec2_secrets_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_iam_role_policy_attachment.lochearn_ec2_observability_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_route_table.lochearn_public_rt01: Refreshing state... [id=rtb-01853bf1ed3e61457]
+aws_route_table.lochearn_private_rt01: Refreshing state... [id=rtb-0a37fa80c3a88b0ac]
+aws_subnet.lochearn_private_subnets[1]: Refreshing state... [id=subnet-0062715522d3c3eb1]
+aws_internet_gateway.lochearn_igw01: Refreshing state... [id=igw-00b037604dc8cc49d]
+aws_security_group.lochearn_ec2_sg01: Refreshing state... [id=sg-01c99a1193ff388e7]
+aws_subnet.lochearn_public_subnets[0]: Refreshing state... [id=subnet-0af68fdfe99dead83]
+aws_subnet.lochearn_private_subnets[0]: Refreshing state... [id=subnet-04d6763b504cb2250]
+aws_subnet.lochearn_public_subnets[1]: Refreshing state... [id=subnet-0147b36939830a1c1]
+aws_route.lochearn_public_default_route: Refreshing state... [id=r-rtb-01853bf1ed3e614571080289494]
+aws_security_group.lochearn_rds_sg01: Refreshing state... [id=sg-02016b076ad871ab9]
+aws_route_table_association.lochearn_public_rta[1]: Refreshing state... [id=rtbassoc-057878a3bd4cc66b3]
+aws_route_table_association.lochearn_public_rta[0]: Refreshing state... [id=rtbassoc-0024869a445b86cbc]
+aws_nat_gateway.lochearn_nat01: Refreshing state... [id=nat-0b7d5db602a063904]
+aws_db_subnet_group.lochearn_rds_subnet_group01: Refreshing state... [id=lochearn-rds-subnet-group01]
+aws_route_table_association.lochearn_private_rta[0]: Refreshing state... [id=rtbassoc-0ded2ae5990431e6e]
+aws_route_table_association.lochearn_private_rta[1]: Refreshing state... [id=rtbassoc-0ab6b06d0d9bffb87]
+aws_route.lochearn_private_default_route: Refreshing state... [id=r-rtb-0a37fa80c3a88b0ac1080289494]
+aws_db_instance.lochearn_rds01: Refreshing state... [id=db-V4APFEGQC732DJEY3R4CIBRDZM]
+aws_secretsmanager_secret_version.lochearn_db_secret_version01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv|terraform-20260228193635852200000005]
+aws_ssm_parameter.lochearn_db_host: Refreshing state... [id=/lab/db/host]
+aws_ssm_parameter.lochearn_db_port: Refreshing state... [id=/lab/db/port]
+aws_instance.lochearn_ec2_01: Refreshing state... [id=i-0a39402c9a86d0b04]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+lab_ec2_public_dns = "ec2-100-52-215-88.compute-1.amazonaws.com"
+lab_ec2_public_ip = "100.52.215.88"
+lab_rds_endpoint = "lochearn-mysql.cedokysgcrdu.us-east-1.rds.amazonaws.com"
+lab_secret_arn = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv"
+lab_secret_name = "lab/rds/mysql"
+lochearn_private_subnet_ids = [
+  "subnet-04d6763b504cb2250",
+  "subnet-0062715522d3c3eb1",
+]
+lochearn_public_subnet_ids = [
+  "subnet-0af68fdfe99dead83",
+  "subnet-0147b36939830a1c1",
+]
+lochearn_vpc_id = "vpc-003919c5b6e3ad6a2"

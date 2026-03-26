@@ -1,0 +1,1306 @@
+aws_secretsmanager_secret.lochearn_db_secret01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv]
+aws_sns_topic.lochearn_incident_topic01: Refreshing state... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic]
+aws_eip.lochearn_nat_eip01: Refreshing state... [id=eipalloc-036db2c6d32adf039]
+aws_vpc.lochearn_vpc01: Refreshing state... [id=vpc-003919c5b6e3ad6a2]
+aws_ssm_parameter.lochearn_db_name: Refreshing state... [id=/lab/db/name]
+aws_ssm_parameter.lochearn_db_user: Refreshing state... [id=/lab/db/username]
+aws_cloudwatch_log_group.lochearn_app_lg01: Refreshing state... [id=/lab/lochearn/app]
+aws_iam_role.lochearn_ec2_role01: Refreshing state... [id=lochearn-ec2-role01]
+aws_iam_policy.lochearn_secrets_read_policy01: Refreshing state... [id=arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_iam_policy.lochearn_observability_policy01: Refreshing state... [id=arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_sns_topic_subscription.lochearn_incident_email01: Refreshing state... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783]
+aws_cloudwatch_metric_alarm.lochearn_db_conn_errors_alarm01: Refreshing state... [id=lochearn-db-connection-failure]
+aws_iam_instance_profile.lochearn_instance_profile01: Refreshing state... [id=lochearn-instance-profile01]
+aws_iam_role_policy_attachment.lochearn_ec2_secrets_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_iam_role_policy_attachment.lochearn_ec2_ssm_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+aws_iam_role_policy_attachment.lochearn_ec2_observability_attach: Refreshing state... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_internet_gateway.lochearn_igw01: Refreshing state... [id=igw-00b037604dc8cc49d]
+aws_route_table.lochearn_private_rt01: Refreshing state... [id=rtb-0a37fa80c3a88b0ac]
+aws_route_table.lochearn_public_rt01: Refreshing state... [id=rtb-01853bf1ed3e61457]
+aws_security_group.lochearn_ec2_sg01: Refreshing state... [id=sg-01c99a1193ff388e7]
+aws_subnet.lochearn_public_subnets[0]: Refreshing state... [id=subnet-0af68fdfe99dead83]
+aws_subnet.lochearn_public_subnets[1]: Refreshing state... [id=subnet-0147b36939830a1c1]
+aws_subnet.lochearn_private_subnets[1]: Refreshing state... [id=subnet-0062715522d3c3eb1]
+aws_subnet.lochearn_private_subnets[0]: Refreshing state... [id=subnet-04d6763b504cb2250]
+aws_security_group.lochearn_rds_sg01: Refreshing state... [id=sg-02016b076ad871ab9]
+aws_route.lochearn_public_default_route: Refreshing state... [id=r-rtb-01853bf1ed3e614571080289494]
+aws_db_subnet_group.lochearn_rds_subnet_group01: Refreshing state... [id=lochearn-rds-subnet-group01]
+aws_nat_gateway.lochearn_nat01: Refreshing state... [id=nat-0b7d5db602a063904]
+aws_route_table_association.lochearn_private_rta[0]: Refreshing state... [id=rtbassoc-0ded2ae5990431e6e]
+aws_route_table_association.lochearn_public_rta[0]: Refreshing state... [id=rtbassoc-0024869a445b86cbc]
+aws_route_table_association.lochearn_private_rta[1]: Refreshing state... [id=rtbassoc-0ab6b06d0d9bffb87]
+aws_route_table_association.lochearn_public_rta[1]: Refreshing state... [id=rtbassoc-057878a3bd4cc66b3]
+aws_route.lochearn_private_default_route: Refreshing state... [id=r-rtb-0a37fa80c3a88b0ac1080289494]
+aws_db_instance.lochearn_rds01: Refreshing state... [id=db-V4APFEGQC732DJEY3R4CIBRDZM]
+aws_ssm_parameter.lochearn_db_port: Refreshing state... [id=/lab/db/port]
+aws_secretsmanager_secret_version.lochearn_db_secret_version01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv|terraform-20260228193635852200000005]
+aws_ssm_parameter.lochearn_db_host: Refreshing state... [id=/lab/db/host]
+aws_instance.lochearn_ec2_01: Refreshing state... [id=i-0a39402c9a86d0b04]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # aws_cloudwatch_log_group.lochearn_app_lg01 will be destroyed
+  - resource "aws_cloudwatch_log_group" "lochearn_app_lg01" {
+      - arn               = "arn:aws:logs:us-east-1:853169228749:log-group:/lab/lochearn/app" -> null
+      - id                = "/lab/lochearn/app" -> null
+      - log_group_class   = "STANDARD" -> null
+      - name              = "/lab/lochearn/app" -> null
+      - region            = "us-east-1" -> null
+      - retention_in_days = 0 -> null
+      - skip_destroy      = false -> null
+      - tags              = {} -> null
+      - tags_all          = {} -> null
+        # (2 unchanged attributes hidden)
+    }
+
+  # aws_cloudwatch_metric_alarm.lochearn_db_conn_errors_alarm01 will be destroyed
+  - resource "aws_cloudwatch_metric_alarm" "lochearn_db_conn_errors_alarm01" {
+      - actions_enabled                       = true -> null
+      - alarm_actions                         = [
+          - "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic",
+        ] -> null
+      - alarm_description                     = "Alarm when DB connection errors are more than 3 in 5 minutes" -> null
+      - alarm_name                            = "lochearn-db-connection-failure" -> null
+      - arn                                   = "arn:aws:cloudwatch:us-east-1:853169228749:alarm:lochearn-db-connection-failure" -> null
+      - comparison_operator                   = "GreaterThanOrEqualToThreshold" -> null
+      - datapoints_to_alarm                   = 0 -> null
+      - dimensions                            = {} -> null
+      - evaluation_periods                    = 1 -> null
+      - id                                    = "lochearn-db-connection-failure" -> null
+      - insufficient_data_actions             = [] -> null
+      - metric_name                           = "DBConnectionErrors" -> null
+      - namespace                             = "Lab/lochearn" -> null
+      - ok_actions                            = [] -> null
+      - period                                = 300 -> null
+      - region                                = "us-east-1" -> null
+      - statistic                             = "Sum" -> null
+      - tags                                  = {} -> null
+      - tags_all                              = {} -> null
+      - threshold                             = 3 -> null
+      - treat_missing_data                    = "notBreaching" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_db_instance.lochearn_rds01 will be destroyed
+  - resource "aws_db_instance" "lochearn_rds01" {
+      - address                               = "lochearn-mysql.cedokysgcrdu.us-east-1.rds.amazonaws.com" -> null
+      - allocated_storage                     = 20 -> null
+      - apply_immediately                     = false -> null
+      - arn                                   = "arn:aws:rds:us-east-1:853169228749:db:lochearn-mysql" -> null
+      - auto_minor_version_upgrade            = true -> null
+      - availability_zone                     = "us-east-1b" -> null
+      - backup_retention_period               = 0 -> null
+      - backup_target                         = "region" -> null
+      - backup_window                         = "09:52-10:22" -> null
+      - ca_cert_identifier                    = "rds-ca-rsa2048-g1" -> null
+      - copy_tags_to_snapshot                 = false -> null
+      - customer_owned_ip_enabled             = false -> null
+      - database_insights_mode                = "standard" -> null
+      - db_name                               = "labdb" -> null
+      - db_subnet_group_name                  = "lochearn-rds-subnet-group01" -> null
+      - dedicated_log_volume                  = false -> null
+      - delete_automated_backups              = true -> null
+      - deletion_protection                   = false -> null
+      - domain_dns_ips                        = [] -> null
+      - enabled_cloudwatch_logs_exports       = [] -> null
+      - endpoint                              = "lochearn-mysql.cedokysgcrdu.us-east-1.rds.amazonaws.com:3306" -> null
+      - engine                                = "mysql" -> null
+      - engine_lifecycle_support              = "open-source-rds-extended-support" -> null
+      - engine_version                        = "8.4.7" -> null
+      - engine_version_actual                 = "8.4.7" -> null
+      - hosted_zone_id                        = "Z2R2ITUGPM61AM" -> null
+      - iam_database_authentication_enabled   = false -> null
+      - id                                    = "db-V4APFEGQC732DJEY3R4CIBRDZM" -> null
+      - identifier                            = "lochearn-mysql" -> null
+      - instance_class                        = "db.t3.micro" -> null
+      - iops                                  = 3000 -> null
+      - license_model                         = "general-public-license" -> null
+      - listener_endpoint                     = [] -> null
+      - maintenance_window                    = "thu:08:02-thu:08:32" -> null
+      - master_user_secret                    = [] -> null
+      - max_allocated_storage                 = 0 -> null
+      - monitoring_interval                   = 0 -> null
+      - multi_az                              = false -> null
+      - network_type                          = "IPV4" -> null
+      - option_group_name                     = "default:mysql-8-4" -> null
+      - parameter_group_name                  = "default.mysql8.4" -> null
+      - password                              = (sensitive value) -> null
+      - password_wo                           = (write-only attribute) -> null
+      - performance_insights_enabled          = false -> null
+      - performance_insights_retention_period = 0 -> null
+      - port                                  = 3306 -> null
+      - publicly_accessible                   = false -> null
+      - region                                = "us-east-1" -> null
+      - replicas                              = [] -> null
+      - resource_id                           = "db-V4APFEGQC732DJEY3R4CIBRDZM" -> null
+      - skip_final_snapshot                   = true -> null
+      - status                                = "stopping" -> null
+      - storage_encrypted                     = false -> null
+      - storage_throughput                    = 125 -> null
+      - storage_type                          = "gp3" -> null
+      - tags                                  = {
+          - "Name" = "lochearn-rds01"
+        } -> null
+      - tags_all                              = {
+          - "Name" = "lochearn-rds01"
+        } -> null
+      - username                              = "admin" -> null
+      - vpc_security_group_ids                = [
+          - "sg-02016b076ad871ab9",
+        ] -> null
+        # (16 unchanged attributes hidden)
+    }
+
+  # aws_db_subnet_group.lochearn_rds_subnet_group01 will be destroyed
+  - resource "aws_db_subnet_group" "lochearn_rds_subnet_group01" {
+      - arn                     = "arn:aws:rds:us-east-1:853169228749:subgrp:lochearn-rds-subnet-group01" -> null
+      - description             = "Managed by Terraform" -> null
+      - id                      = "lochearn-rds-subnet-group01" -> null
+      - name                    = "lochearn-rds-subnet-group01" -> null
+      - region                  = "us-east-1" -> null
+      - subnet_ids              = [
+          - "subnet-0062715522d3c3eb1",
+          - "subnet-04d6763b504cb2250",
+        ] -> null
+      - supported_network_types = [
+          - "IPV4",
+        ] -> null
+      - tags                    = {
+          - "Name" = "lochearn-rds-subnet-group01"
+        } -> null
+      - tags_all                = {
+          - "Name" = "lochearn-rds-subnet-group01"
+        } -> null
+      - vpc_id                  = "vpc-003919c5b6e3ad6a2" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_eip.lochearn_nat_eip01 will be destroyed
+  - resource "aws_eip" "lochearn_nat_eip01" {
+      - allocation_id            = "eipalloc-036db2c6d32adf039" -> null
+      - arn                      = "arn:aws:ec2:us-east-1:853169228749:elastic-ip/eipalloc-036db2c6d32adf039" -> null
+      - association_id           = "eipassoc-03c94b154dad7308d" -> null
+      - domain                   = "vpc" -> null
+      - id                       = "eipalloc-036db2c6d32adf039" -> null
+      - network_border_group     = "us-east-1" -> null
+      - network_interface        = "eni-01a5e20f859a19768" -> null
+      - private_dns              = "ip-10-0-1-243.ec2.internal" -> null
+      - private_ip               = "10.0.1.243" -> null
+      - public_dns               = "ec2-44-194-118-35.compute-1.amazonaws.com" -> null
+      - public_ip                = "44.194.118.35" -> null
+      - public_ipv4_pool         = "amazon" -> null
+      - region                   = "us-east-1" -> null
+      - tags                     = {
+          - "Name" = "lochearn-nat-eip01"
+        } -> null
+      - tags_all                 = {
+          - "Name" = "lochearn-nat-eip01"
+        } -> null
+        # (5 unchanged attributes hidden)
+    }
+
+  # aws_iam_instance_profile.lochearn_instance_profile01 will be destroyed
+  - resource "aws_iam_instance_profile" "lochearn_instance_profile01" {
+      - arn         = "arn:aws:iam::853169228749:instance-profile/lochearn-instance-profile01" -> null
+      - create_date = "2026-02-28T19:31:08Z" -> null
+      - id          = "lochearn-instance-profile01" -> null
+      - name        = "lochearn-instance-profile01" -> null
+      - path        = "/" -> null
+      - role        = "lochearn-ec2-role01" -> null
+      - tags        = {} -> null
+      - tags_all    = {} -> null
+      - unique_id   = "AIPA4NJGZJPGWSNKDZATZ" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_iam_policy.lochearn_observability_policy01 will be destroyed
+  - resource "aws_iam_policy" "lochearn_observability_policy01" {
+      - arn              = "arn:aws:iam::853169228749:policy/lochearn-observability-policy01" -> null
+      - attachment_count = 1 -> null
+      - description      = "Allow CW Logs writes + PutMetricData" -> null
+      - id               = "arn:aws:iam::853169228749:policy/lochearn-observability-policy01" -> null
+      - name             = "lochearn-observability-policy01" -> null
+      - path             = "/" -> null
+      - policy           = jsonencode(
+            {
+              - Statement = [
+                  - {
+                      - Action    = [
+                          - "cloudwatch:PutMetricData",
+                        ]
+                      - Condition = {
+                          - StringEquals = {
+                              - "cloudwatch:namespace" = "Lab/lochearn"
+                            }
+                        }
+                      - Effect    = "Allow"
+                      - Resource  = "*"
+                    },
+                  - {
+                      - Action   = [
+                          - "logs:CreateLogStream",
+                          - "logs:PutLogEvents",
+                          - "logs:DescribeLogStreams",
+                        ]
+                      - Effect   = "Allow"
+                      - Resource = "arn:aws:logs:us-east-1:853169228749:log-group:/lab/lochearn/app:*"
+                    },
+                ]
+              - Version   = "2012-10-17"
+            }
+        ) -> null
+      - policy_id        = "ANPA4NJGZJPGU4DEPVRDW" -> null
+      - tags             = {} -> null
+      - tags_all         = {} -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_iam_policy.lochearn_secrets_read_policy01 will be destroyed
+  - resource "aws_iam_policy" "lochearn_secrets_read_policy01" {
+      - arn              = "arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01" -> null
+      - attachment_count = 1 -> null
+      - description      = "Read access to the lab db secret only" -> null
+      - id               = "arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01" -> null
+      - name             = "lochearn-secrets-read-policy01" -> null
+      - path             = "/" -> null
+      - policy           = jsonencode(
+            {
+              - Statement = [
+                  - {
+                      - Action   = [
+                          - "secretsmanager:GetSecretValue",
+                          - "secretsmanager:DescribeSecret",
+                        ]
+                      - Effect   = "Allow"
+                      - Resource = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv"
+                    },
+                ]
+              - Version   = "2012-10-17"
+            }
+        ) -> null
+      - policy_id        = "ANPA4NJGZJPG5CYCPSV5D" -> null
+      - tags             = {} -> null
+      - tags_all         = {} -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_iam_role.lochearn_ec2_role01 will be destroyed
+  - resource "aws_iam_role" "lochearn_ec2_role01" {
+      - arn                   = "arn:aws:iam::853169228749:role/lochearn-ec2-role01" -> null
+      - assume_role_policy    = jsonencode(
+            {
+              - Statement = [
+                  - {
+                      - Action    = "sts:AssumeRole"
+                      - Effect    = "Allow"
+                      - Principal = {
+                          - Service = "ec2.amazonaws.com"
+                        }
+                    },
+                ]
+              - Version   = "2012-10-17"
+            }
+        ) -> null
+      - create_date           = "2026-02-28T19:31:08Z" -> null
+      - force_detach_policies = false -> null
+      - id                    = "lochearn-ec2-role01" -> null
+      - managed_policy_arns   = [
+          - "arn:aws:iam::853169228749:policy/lochearn-observability-policy01",
+          - "arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01",
+          - "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore",
+        ] -> null
+      - max_session_duration  = 3600 -> null
+      - name                  = "lochearn-ec2-role01" -> null
+      - path                  = "/" -> null
+      - tags                  = {} -> null
+      - tags_all              = {} -> null
+      - unique_id             = "AROA4NJGZJPGSDE4LK3YK" -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_iam_role_policy_attachment.lochearn_ec2_observability_attach will be destroyed
+  - resource "aws_iam_role_policy_attachment" "lochearn_ec2_observability_attach" {
+      - id         = "lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-observability-policy01" -> null
+      - policy_arn = "arn:aws:iam::853169228749:policy/lochearn-observability-policy01" -> null
+      - role       = "lochearn-ec2-role01" -> null
+    }
+
+  # aws_iam_role_policy_attachment.lochearn_ec2_secrets_attach will be destroyed
+  - resource "aws_iam_role_policy_attachment" "lochearn_ec2_secrets_attach" {
+      - id         = "lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01" -> null
+      - policy_arn = "arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01" -> null
+      - role       = "lochearn-ec2-role01" -> null
+    }
+
+  # aws_iam_role_policy_attachment.lochearn_ec2_ssm_attach will be destroyed
+  - resource "aws_iam_role_policy_attachment" "lochearn_ec2_ssm_attach" {
+      - id         = "lochearn-ec2-role01/arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore" -> null
+      - policy_arn = "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore" -> null
+      - role       = "lochearn-ec2-role01" -> null
+    }
+
+  # aws_instance.lochearn_ec2_01 will be destroyed
+  - resource "aws_instance" "lochearn_ec2_01" {
+      - ami                                  = "ami-0c02fb55956c7d316" -> null
+      - arn                                  = "arn:aws:ec2:us-east-1:853169228749:instance/i-0a39402c9a86d0b04" -> null
+      - associate_public_ip_address          = false -> null
+      - availability_zone                    = "us-east-1a" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - iam_instance_profile                 = "lochearn-instance-profile01" -> null
+      - id                                   = "i-0a39402c9a86d0b04" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "stopped" -> null
+      - instance_type                        = "t3.micro" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-00a011dfe79ea57c5" -> null
+      - private_dns                          = "ip-10-0-1-77.ec2.internal" -> null
+      - private_ip                           = "10.0.1.77" -> null
+      - region                               = "us-east-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-0af68fdfe99dead83" -> null
+      - tags                                 = {
+          - "Name" = "lochearn-ec2-01"
+        } -> null
+      - tags_all                             = {
+          - "Name" = "lochearn-ec2-01"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = <<-EOT
+            #!/bin/bash
+            set -euo pipefail
+            
+            yum update -y
+            yum install -y python3 python3-pip jq mysql
+            
+            mkdir -p /opt/labapp
+            mkdir -p /var/log/labapp
+            chmod 755 /var/log/labapp
+            
+            cat > /opt/labapp/app.py <<'PY'
+            import json
+            import os
+            from datetime import datetime
+            
+            import boto3
+            import pymysql
+            from flask import Flask, request
+            
+            REGION = os.environ.get("AWS_REGION", "us-east-1")
+            SECRET_ID = os.environ.get("SECRET_ID", "lab/rds/mysql")
+            LOG_FILE = "/var/log/labapp/app.log"
+            
+            METRIC_NAMESPACE = os.environ.get("METRIC_NAMESPACE", "Lab/lochearn")
+            METRIC_NAME = os.environ.get("METRIC_NAME", "DBConnectionErrors")
+            
+            app = Flask(__name__)
+            
+            def log(msg):
+                ts = datetime.utcnow().isoformat()
+                with open(LOG_FILE, "a") as f:
+                    f.write(f"{ts}Z {msg}\n")
+            
+            def get_secret():
+                client = boto3.client("secretsmanager", region_name=REGION)
+                resp = client.get_secret_value(SecretId=SECRET_ID)
+                return json.loads(resp["SecretString"])
+            
+            def put_metric():
+                cw = boto3.client("cloudwatch", region_name=REGION)
+                cw.put_metric_data(
+                    Namespace=METRIC_NAMESPACE,
+                    MetricData=[{"MetricName": METRIC_NAME, "Value": 1, "Unit": "Count"}],
+                )
+            
+            def get_conn():
+                s = get_secret()
+                return pymysql.connect(
+                    host=s["host"],
+                    user=s["username"],
+                    password=s["password"],
+                    database=s["dbname"],
+                    port=int(s["port"]),
+                    connect_timeout=5,
+                    autocommit=True,
+                )
+            
+            @app.get("/")
+            def home():
+                return (
+                    "EC2 → RDS Integration Lab\n"
+                    "Try:\n"
+                    "  /init\n"
+                    "  /add?note=test\n"
+                    "  /list\n"
+                    "  /health\n"
+                ), 200, {"Content-Type": "text/plain; charset=utf-8"}
+            
+            @app.get("/health")
+            def health():
+                try:
+                    with get_conn() as conn:
+                        with conn.cursor() as cur:
+                            cur.execute("SELECT 1")
+                    log("HEALTH OK db_connect=success")
+                    return "OK\n", 200, {"Content-Type": "text/plain; charset=utf-8"}
+                except Exception as e:
+                    log(f"HEALTH ERROR db_connect=fail err={e!r}")
+                    try:
+                        put_metric()
+                    except Exception:
+                        pass
+                    return "DB FAIL\n", 500, {"Content-Type": "text/plain; charset=utf-8"}
+            
+            @app.get("/init")
+            def init_db():
+                try:
+                    with get_conn() as conn:
+                        with conn.cursor() as cur:
+                            cur.execute(
+                                "CREATE TABLE IF NOT EXISTS notes ("
+                                " id INT AUTO_INCREMENT PRIMARY KEY,"
+                                " note VARCHAR(255) NOT NULL,"
+                                " created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP"
+                                ")"
+                            )
+                    log("INIT OK")
+                    return "OK: initialized\n", 200, {"Content-Type": "text/plain; charset=utf-8"}
+                except Exception as e:
+                    log(f"INIT ERROR err={e!r}")
+                    try:
+                        put_metric()
+                    except Exception:
+                        pass
+                    return "ERROR\n", 500, {"Content-Type": "text/plain; charset=utf-8"}
+            
+            @app.get("/add")
+            def add_note():
+                note = request.args.get("note", "").strip()
+                if not note:
+                    return "ERROR: provide ?note=...\n", 400, {"Content-Type": "text/plain; charset=utf-8"}
+                try:
+                    with get_conn() as conn:
+                        with conn.cursor() as cur:
+                            cur.execute("INSERT INTO notes(note) VALUES (%s)", (note,))
+                    log(f"ADD OK note={note!r}")
+                    return f"OK: inserted '{note}'\n", 200, {"Content-Type": "text/plain; charset=utf-8"}
+                except Exception as e:
+                    log(f"ADD ERROR note={note!r} err={e!r}")
+                    try:
+                        put_metric()
+                    except Exception:
+                        pass
+                    return "ERROR\n", 500, {"Content-Type": "text/plain; charset=utf-8"}
+            
+            @app.get("/list")
+            def list_notes():
+                try:
+                    with get_conn() as conn:
+                        with conn.cursor() as cur:
+                            cur.execute("SELECT id, note, created_at FROM notes ORDER BY id DESC LIMIT 50")
+                            rows = cur.fetchall()
+                    out = ["id\tnote\tcreated_at"]
+                    for r in rows:
+                        out.append(f"{r[0]}\t{r[1]}\t{r[2]}")
+                    log(f"LIST OK count={len(rows)}")
+                    return "\n".join(out) + "\n", 200, {"Content-Type": "text/plain; charset=utf-8"}
+                except Exception as e:
+                    log(f"LIST ERROR err={e!r}")
+                    try:
+                        put_metric()
+                    except Exception:
+                        pass
+                    return "ERROR\n", 500, {"Content-Type": "text/plain; charset=utf-8"}
+            
+            if __name__ == "__main__":
+                log("START app_boot=1")
+                app.run(host="0.0.0.0", port=80)
+            PY
+            
+            pip3 install --no-cache-dir flask pymysql boto3 cryptography
+            
+            cat > /etc/systemd/system/labapp.service <<'UNIT'
+            [Unit]
+            Description=EC2 RDS Integration Lab App (Flask)
+            After=network-online.target
+            Wants=network-online.target
+            
+            [Service]
+            Type=simple
+            Environment=AWS_REGION=us-east-1
+            Environment=SECRET_ID=lab/rds/mysql
+            Environment=METRIC_NAMESPACE=Lab/lochearn
+            Environment=METRIC_NAME=DBConnectionErrors
+            ExecStart=/usr/bin/python3 /opt/labapp/app.py
+            Restart=always
+            RestartSec=2
+            
+            [Install]
+            WantedBy=multi-user.target
+            UNIT
+            
+            systemctl daemon-reload
+            systemctl enable --now labapp
+        EOT -> null
+      - user_data_replace_on_change          = true -> null
+      - vpc_security_group_ids               = [
+          - "sg-01c99a1193ff388e7",
+        ] -> null
+        # (10 unchanged attributes hidden)
+
+      - capacity_reservation_specification {
+          - capacity_reservation_preference = "open" -> null
+        }
+
+      - cpu_options {
+          - core_count       = 1 -> null
+          - threads_per_core = 2 -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - credit_specification {
+          - cpu_credits = "unlimited" -> null
+        }
+
+      - enclave_options {
+          - enabled = false -> null
+        }
+
+      - maintenance_options {
+          - auto_recovery = "default" -> null
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-00a011dfe79ea57c5" -> null
+        }
+
+      - private_dns_name_options {
+          - enable_resource_name_dns_a_record    = false -> null
+          - enable_resource_name_dns_aaaa_record = false -> null
+          - hostname_type                        = "ip-name" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/xvda" -> null
+          - encrypted             = false -> null
+          - iops                  = 100 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-0211fdaf313805a0f" -> null
+          - volume_size           = 8 -> null
+          - volume_type           = "gp2" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # aws_internet_gateway.lochearn_igw01 will be destroyed
+  - resource "aws_internet_gateway" "lochearn_igw01" {
+      - arn      = "arn:aws:ec2:us-east-1:853169228749:internet-gateway/igw-00b037604dc8cc49d" -> null
+      - id       = "igw-00b037604dc8cc49d" -> null
+      - owner_id = "853169228749" -> null
+      - region   = "us-east-1" -> null
+      - tags     = {
+          - "Name" = "lochearn-igw01"
+        } -> null
+      - tags_all = {
+          - "Name" = "lochearn-igw01"
+        } -> null
+      - vpc_id   = "vpc-003919c5b6e3ad6a2" -> null
+    }
+
+  # aws_nat_gateway.lochearn_nat01 will be destroyed
+  - resource "aws_nat_gateway" "lochearn_nat01" {
+      - allocation_id                      = "eipalloc-036db2c6d32adf039" -> null
+      - association_id                     = "eipassoc-03c94b154dad7308d" -> null
+      - connectivity_type                  = "public" -> null
+      - id                                 = "nat-0b7d5db602a063904" -> null
+      - network_interface_id               = "eni-01a5e20f859a19768" -> null
+      - private_ip                         = "10.0.1.243" -> null
+      - public_ip                          = "44.194.118.35" -> null
+      - region                             = "us-east-1" -> null
+      - secondary_allocation_ids           = [] -> null
+      - secondary_private_ip_address_count = 0 -> null
+      - secondary_private_ip_addresses     = [] -> null
+      - subnet_id                          = "subnet-0af68fdfe99dead83" -> null
+      - tags                               = {
+          - "Name" = "lochearn-nat01"
+        } -> null
+      - tags_all                           = {
+          - "Name" = "lochearn-nat01"
+        } -> null
+    }
+
+  # aws_route.lochearn_private_default_route will be destroyed
+  - resource "aws_route" "lochearn_private_default_route" {
+      - destination_cidr_block      = "0.0.0.0/0" -> null
+      - id                          = "r-rtb-0a37fa80c3a88b0ac1080289494" -> null
+      - nat_gateway_id              = "nat-0b7d5db602a063904" -> null
+      - origin                      = "CreateRoute" -> null
+      - region                      = "us-east-1" -> null
+      - route_table_id              = "rtb-0a37fa80c3a88b0ac" -> null
+      - state                       = "active" -> null
+        # (13 unchanged attributes hidden)
+    }
+
+  # aws_route.lochearn_public_default_route will be destroyed
+  - resource "aws_route" "lochearn_public_default_route" {
+      - destination_cidr_block      = "0.0.0.0/0" -> null
+      - gateway_id                  = "igw-00b037604dc8cc49d" -> null
+      - id                          = "r-rtb-01853bf1ed3e614571080289494" -> null
+      - origin                      = "CreateRoute" -> null
+      - region                      = "us-east-1" -> null
+      - route_table_id              = "rtb-01853bf1ed3e61457" -> null
+      - state                       = "active" -> null
+        # (13 unchanged attributes hidden)
+    }
+
+  # aws_route_table.lochearn_private_rt01 will be destroyed
+  - resource "aws_route_table" "lochearn_private_rt01" {
+      - arn              = "arn:aws:ec2:us-east-1:853169228749:route-table/rtb-0a37fa80c3a88b0ac" -> null
+      - id               = "rtb-0a37fa80c3a88b0ac" -> null
+      - owner_id         = "853169228749" -> null
+      - propagating_vgws = [] -> null
+      - region           = "us-east-1" -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - nat_gateway_id             = "nat-0b7d5db602a063904"
+                # (11 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "Name" = "lochearn-private-rt01"
+        } -> null
+      - tags_all         = {
+          - "Name" = "lochearn-private-rt01"
+        } -> null
+      - vpc_id           = "vpc-003919c5b6e3ad6a2" -> null
+    }
+
+  # aws_route_table.lochearn_public_rt01 will be destroyed
+  - resource "aws_route_table" "lochearn_public_rt01" {
+      - arn              = "arn:aws:ec2:us-east-1:853169228749:route-table/rtb-01853bf1ed3e61457" -> null
+      - id               = "rtb-01853bf1ed3e61457" -> null
+      - owner_id         = "853169228749" -> null
+      - propagating_vgws = [] -> null
+      - region           = "us-east-1" -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - gateway_id                 = "igw-00b037604dc8cc49d"
+                # (11 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "Name" = "lochearn-public-rt01"
+        } -> null
+      - tags_all         = {
+          - "Name" = "lochearn-public-rt01"
+        } -> null
+      - vpc_id           = "vpc-003919c5b6e3ad6a2" -> null
+    }
+
+  # aws_route_table_association.lochearn_private_rta[0] will be destroyed
+  - resource "aws_route_table_association" "lochearn_private_rta" {
+      - id             = "rtbassoc-0ded2ae5990431e6e" -> null
+      - region         = "us-east-1" -> null
+      - route_table_id = "rtb-0a37fa80c3a88b0ac" -> null
+      - subnet_id      = "subnet-04d6763b504cb2250" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table_association.lochearn_private_rta[1] will be destroyed
+  - resource "aws_route_table_association" "lochearn_private_rta" {
+      - id             = "rtbassoc-0ab6b06d0d9bffb87" -> null
+      - region         = "us-east-1" -> null
+      - route_table_id = "rtb-0a37fa80c3a88b0ac" -> null
+      - subnet_id      = "subnet-0062715522d3c3eb1" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table_association.lochearn_public_rta[0] will be destroyed
+  - resource "aws_route_table_association" "lochearn_public_rta" {
+      - id             = "rtbassoc-0024869a445b86cbc" -> null
+      - region         = "us-east-1" -> null
+      - route_table_id = "rtb-01853bf1ed3e61457" -> null
+      - subnet_id      = "subnet-0af68fdfe99dead83" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table_association.lochearn_public_rta[1] will be destroyed
+  - resource "aws_route_table_association" "lochearn_public_rta" {
+      - id             = "rtbassoc-057878a3bd4cc66b3" -> null
+      - region         = "us-east-1" -> null
+      - route_table_id = "rtb-01853bf1ed3e61457" -> null
+      - subnet_id      = "subnet-0147b36939830a1c1" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_secretsmanager_secret.lochearn_db_secret01 will be destroyed
+  - resource "aws_secretsmanager_secret" "lochearn_db_secret01" {
+      - arn                            = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv" -> null
+      - force_overwrite_replica_secret = false -> null
+      - id                             = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv" -> null
+      - name                           = "lab/rds/mysql" -> null
+      - recovery_window_in_days        = 0 -> null
+      - region                         = "us-east-1" -> null
+      - tags                           = {} -> null
+      - tags_all                       = {} -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_secretsmanager_secret_version.lochearn_db_secret_version01 will be destroyed
+  - resource "aws_secretsmanager_secret_version" "lochearn_db_secret_version01" {
+      - arn              = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv" -> null
+      - id               = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv|terraform-20260228193635852200000005" -> null
+      - region           = "us-east-1" -> null
+      - secret_id        = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv" -> null
+      - secret_string    = (sensitive value) -> null
+      - secret_string_wo = (write-only attribute) -> null
+      - version_id       = "terraform-20260228193635852200000005" -> null
+      - version_stages   = [
+          - "AWSCURRENT",
+        ] -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_security_group.lochearn_ec2_sg01 will be destroyed
+  - resource "aws_security_group" "lochearn_ec2_sg01" {
+      - arn                    = "arn:aws:ec2:us-east-1:853169228749:security-group/sg-01c99a1193ff388e7" -> null
+      - description            = "EC2 app security group" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "All outbound"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-01c99a1193ff388e7" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "HTTP"
+              - from_port        = 80
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 80
+            },
+        ] -> null
+      - name                   = "lochearn-ec2-sg01" -> null
+      - owner_id               = "853169228749" -> null
+      - region                 = "us-east-1" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "Name" = "lochearn-ec2-sg01"
+        } -> null
+      - tags_all               = {
+          - "Name" = "lochearn-ec2-sg01"
+        } -> null
+      - vpc_id                 = "vpc-003919c5b6e3ad6a2" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_security_group.lochearn_rds_sg01 will be destroyed
+  - resource "aws_security_group" "lochearn_rds_sg01" {
+      - arn                    = "arn:aws:ec2:us-east-1:853169228749:security-group/sg-02016b076ad871ab9" -> null
+      - description            = "RDS security group (MySQL from EC2 only)" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "All outbound"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-02016b076ad871ab9" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = []
+              - description      = "MySQL from EC2 SG"
+              - from_port        = 3306
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = [
+                  - "sg-01c99a1193ff388e7",
+                ]
+              - self             = false
+              - to_port          = 3306
+            },
+        ] -> null
+      - name                   = "lochearn-rds-sg01" -> null
+      - owner_id               = "853169228749" -> null
+      - region                 = "us-east-1" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "Name" = "lochearn-rds-sg01"
+        } -> null
+      - tags_all               = {
+          - "Name" = "lochearn-rds-sg01"
+        } -> null
+      - vpc_id                 = "vpc-003919c5b6e3ad6a2" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_sns_topic.lochearn_incident_topic01 will be destroyed
+  - resource "aws_sns_topic" "lochearn_incident_topic01" {
+      - application_success_feedback_sample_rate = 0 -> null
+      - arn                                      = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic" -> null
+      - content_based_deduplication              = false -> null
+      - fifo_topic                               = false -> null
+      - firehose_success_feedback_sample_rate    = 0 -> null
+      - http_success_feedback_sample_rate        = 0 -> null
+      - id                                       = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic" -> null
+      - lambda_success_feedback_sample_rate      = 0 -> null
+      - name                                     = "lochearn-incident-topic" -> null
+      - owner                                    = "853169228749" -> null
+      - policy                                   = jsonencode(
+            {
+              - Id        = "__default_policy_ID"
+              - Statement = [
+                  - {
+                      - Action    = [
+                          - "SNS:GetTopicAttributes",
+                          - "SNS:SetTopicAttributes",
+                          - "SNS:AddPermission",
+                          - "SNS:RemovePermission",
+                          - "SNS:DeleteTopic",
+                          - "SNS:Subscribe",
+                          - "SNS:ListSubscriptionsByTopic",
+                          - "SNS:Publish",
+                        ]
+                      - Condition = {
+                          - StringEquals = {
+                              - "AWS:SourceOwner" = "853169228749"
+                            }
+                        }
+                      - Effect    = "Allow"
+                      - Principal = {
+                          - AWS = "*"
+                        }
+                      - Resource  = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic"
+                      - Sid       = "__default_statement_ID"
+                    },
+                ]
+              - Version   = "2008-10-17"
+            }
+        ) -> null
+      - region                                   = "us-east-1" -> null
+      - signature_version                        = 0 -> null
+      - sqs_success_feedback_sample_rate         = 0 -> null
+      - tags                                     = {} -> null
+      - tags_all                                 = {} -> null
+        # (18 unchanged attributes hidden)
+    }
+
+  # aws_sns_topic_subscription.lochearn_incident_email01 will be destroyed
+  - resource "aws_sns_topic_subscription" "lochearn_incident_email01" {
+      - arn                             = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783" -> null
+      - confirmation_timeout_in_minutes = 1 -> null
+      - confirmation_was_authenticated  = false -> null
+      - endpoint                        = "cekdesigns@gmail.com" -> null
+      - endpoint_auto_confirms          = false -> null
+      - id                              = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783" -> null
+      - owner_id                        = "853169228749" -> null
+      - pending_confirmation            = false -> null
+      - protocol                        = "email" -> null
+      - raw_message_delivery            = false -> null
+      - region                          = "us-east-1" -> null
+      - topic_arn                       = "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic" -> null
+        # (6 unchanged attributes hidden)
+    }
+
+  # aws_ssm_parameter.lochearn_db_host will be destroyed
+  - resource "aws_ssm_parameter" "lochearn_db_host" {
+      - arn             = "arn:aws:ssm:us-east-1:853169228749:parameter/lab/db/host" -> null
+      - data_type       = "text" -> null
+      - has_value_wo    = false -> null
+      - id              = "/lab/db/host" -> null
+      - name            = "/lab/db/host" -> null
+      - overwrite       = true -> null
+      - region          = "us-east-1" -> null
+      - tags            = {} -> null
+      - tags_all        = {} -> null
+      - tier            = "Standard" -> null
+      - type            = "String" -> null
+      - value           = (sensitive value) -> null
+      - value_wo        = (write-only attribute) -> null
+      - version         = 1 -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_ssm_parameter.lochearn_db_name will be destroyed
+  - resource "aws_ssm_parameter" "lochearn_db_name" {
+      - arn             = "arn:aws:ssm:us-east-1:853169228749:parameter/lab/db/name" -> null
+      - data_type       = "text" -> null
+      - has_value_wo    = false -> null
+      - id              = "/lab/db/name" -> null
+      - name            = "/lab/db/name" -> null
+      - overwrite       = true -> null
+      - region          = "us-east-1" -> null
+      - tags            = {} -> null
+      - tags_all        = {} -> null
+      - tier            = "Standard" -> null
+      - type            = "String" -> null
+      - value           = (sensitive value) -> null
+      - value_wo        = (write-only attribute) -> null
+      - version         = 1 -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_ssm_parameter.lochearn_db_port will be destroyed
+  - resource "aws_ssm_parameter" "lochearn_db_port" {
+      - arn             = "arn:aws:ssm:us-east-1:853169228749:parameter/lab/db/port" -> null
+      - data_type       = "text" -> null
+      - has_value_wo    = false -> null
+      - id              = "/lab/db/port" -> null
+      - name            = "/lab/db/port" -> null
+      - overwrite       = true -> null
+      - region          = "us-east-1" -> null
+      - tags            = {} -> null
+      - tags_all        = {} -> null
+      - tier            = "Standard" -> null
+      - type            = "String" -> null
+      - value           = (sensitive value) -> null
+      - value_wo        = (write-only attribute) -> null
+      - version         = 1 -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_ssm_parameter.lochearn_db_user will be destroyed
+  - resource "aws_ssm_parameter" "lochearn_db_user" {
+      - arn             = "arn:aws:ssm:us-east-1:853169228749:parameter/lab/db/username" -> null
+      - data_type       = "text" -> null
+      - has_value_wo    = false -> null
+      - id              = "/lab/db/username" -> null
+      - name            = "/lab/db/username" -> null
+      - overwrite       = true -> null
+      - region          = "us-east-1" -> null
+      - tags            = {} -> null
+      - tags_all        = {} -> null
+      - tier            = "Standard" -> null
+      - type            = "String" -> null
+      - value           = (sensitive value) -> null
+      - value_wo        = (write-only attribute) -> null
+      - version         = 1 -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_subnet.lochearn_private_subnets[0] will be destroyed
+  - resource "aws_subnet" "lochearn_private_subnets" {
+      - arn                                            = "arn:aws:ec2:us-east-1:853169228749:subnet/subnet-04d6763b504cb2250" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1a" -> null
+      - availability_zone_id                           = "use1-az1" -> null
+      - cidr_block                                     = "10.0.101.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-04d6763b504cb2250" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = false -> null
+      - owner_id                                       = "853169228749" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "us-east-1" -> null
+      - tags                                           = {
+          - "Name" = "lochearn-private-1"
+        } -> null
+      - tags_all                                       = {
+          - "Name" = "lochearn-private-1"
+        } -> null
+      - vpc_id                                         = "vpc-003919c5b6e3ad6a2" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_subnet.lochearn_private_subnets[1] will be destroyed
+  - resource "aws_subnet" "lochearn_private_subnets" {
+      - arn                                            = "arn:aws:ec2:us-east-1:853169228749:subnet/subnet-0062715522d3c3eb1" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1b" -> null
+      - availability_zone_id                           = "use1-az2" -> null
+      - cidr_block                                     = "10.0.102.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-0062715522d3c3eb1" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = false -> null
+      - owner_id                                       = "853169228749" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "us-east-1" -> null
+      - tags                                           = {
+          - "Name" = "lochearn-private-2"
+        } -> null
+      - tags_all                                       = {
+          - "Name" = "lochearn-private-2"
+        } -> null
+      - vpc_id                                         = "vpc-003919c5b6e3ad6a2" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_subnet.lochearn_public_subnets[0] will be destroyed
+  - resource "aws_subnet" "lochearn_public_subnets" {
+      - arn                                            = "arn:aws:ec2:us-east-1:853169228749:subnet/subnet-0af68fdfe99dead83" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1a" -> null
+      - availability_zone_id                           = "use1-az1" -> null
+      - cidr_block                                     = "10.0.1.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-0af68fdfe99dead83" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "853169228749" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "us-east-1" -> null
+      - tags                                           = {
+          - "Name" = "lochearn-public-1"
+        } -> null
+      - tags_all                                       = {
+          - "Name" = "lochearn-public-1"
+        } -> null
+      - vpc_id                                         = "vpc-003919c5b6e3ad6a2" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_subnet.lochearn_public_subnets[1] will be destroyed
+  - resource "aws_subnet" "lochearn_public_subnets" {
+      - arn                                            = "arn:aws:ec2:us-east-1:853169228749:subnet/subnet-0147b36939830a1c1" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1b" -> null
+      - availability_zone_id                           = "use1-az2" -> null
+      - cidr_block                                     = "10.0.2.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-0147b36939830a1c1" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "853169228749" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "us-east-1" -> null
+      - tags                                           = {
+          - "Name" = "lochearn-public-2"
+        } -> null
+      - tags_all                                       = {
+          - "Name" = "lochearn-public-2"
+        } -> null
+      - vpc_id                                         = "vpc-003919c5b6e3ad6a2" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # aws_vpc.lochearn_vpc01 will be destroyed
+  - resource "aws_vpc" "lochearn_vpc01" {
+      - arn                                  = "arn:aws:ec2:us-east-1:853169228749:vpc/vpc-003919c5b6e3ad6a2" -> null
+      - assign_generated_ipv6_cidr_block     = false -> null
+      - cidr_block                           = "10.0.0.0/16" -> null
+      - default_network_acl_id               = "acl-0606184ded7cd01aa" -> null
+      - default_route_table_id               = "rtb-0eade0f1c45ef35cc" -> null
+      - default_security_group_id            = "sg-07bed1260476b0bb9" -> null
+      - dhcp_options_id                      = "dopt-062c80ae02829c8c9" -> null
+      - enable_dns_hostnames                 = true -> null
+      - enable_dns_support                   = true -> null
+      - enable_network_address_usage_metrics = false -> null
+      - id                                   = "vpc-003919c5b6e3ad6a2" -> null
+      - instance_tenancy                     = "default" -> null
+      - ipv6_netmask_length                  = 0 -> null
+      - main_route_table_id                  = "rtb-0eade0f1c45ef35cc" -> null
+      - owner_id                             = "853169228749" -> null
+      - region                               = "us-east-1" -> null
+      - tags                                 = {
+          - "Name" = "lochearn-vpc01"
+        } -> null
+      - tags_all                             = {
+          - "Name" = "lochearn-vpc01"
+        } -> null
+        # (4 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 38 to destroy.
+
+Changes to Outputs:
+  - lab_ec2_public_dns          = "ec2-100-52-215-88.compute-1.amazonaws.com" -> null
+  - lab_ec2_public_ip           = "100.52.215.88" -> null
+  - lab_rds_endpoint            = "lochearn-mysql.cedokysgcrdu.us-east-1.rds.amazonaws.com" -> null
+  - lab_secret_arn              = "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv" -> null
+  - lab_secret_name             = "lab/rds/mysql" -> null
+  - lochearn_private_subnet_ids = [
+      - "subnet-04d6763b504cb2250",
+      - "subnet-0062715522d3c3eb1",
+    ] -> null
+  - lochearn_public_subnet_ids  = [
+      - "subnet-0af68fdfe99dead83",
+      - "subnet-0147b36939830a1c1",
+    ] -> null
+  - lochearn_vpc_id             = "vpc-003919c5b6e3ad6a2" -> null
+aws_iam_role_policy_attachment.lochearn_ec2_ssm_attach: Destroying... [id=lochearn-ec2-role01/arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+aws_route_table_association.lochearn_public_rta[1]: Destroying... [id=rtbassoc-057878a3bd4cc66b3]
+aws_ssm_parameter.lochearn_db_name: Destroying... [id=/lab/db/name]
+aws_ssm_parameter.lochearn_db_user: Destroying... [id=/lab/db/username]
+aws_route_table_association.lochearn_private_rta[1]: Destroying... [id=rtbassoc-0ab6b06d0d9bffb87]
+aws_ssm_parameter.lochearn_db_port: Destroying... [id=/lab/db/port]
+aws_iam_role_policy_attachment.lochearn_ec2_observability_attach: Destroying... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_route_table_association.lochearn_public_rta[0]: Destroying... [id=rtbassoc-0024869a445b86cbc]
+aws_ssm_parameter.lochearn_db_host: Destroying... [id=/lab/db/host]
+aws_instance.lochearn_ec2_01: Destroying... [id=i-0a39402c9a86d0b04]
+aws_iam_role_policy_attachment.lochearn_ec2_observability_attach: Destruction complete after 0s
+aws_ssm_parameter.lochearn_db_port: Destruction complete after 0s
+aws_ssm_parameter.lochearn_db_host: Destruction complete after 0s
+aws_iam_role_policy_attachment.lochearn_ec2_ssm_attach: Destruction complete after 0s
+aws_ssm_parameter.lochearn_db_name: Destruction complete after 0s
+aws_route_table_association.lochearn_private_rta[0]: Destroying... [id=rtbassoc-0ded2ae5990431e6e]
+aws_secretsmanager_secret_version.lochearn_db_secret_version01: Destroying... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv|terraform-20260228193635852200000005]
+aws_iam_role_policy_attachment.lochearn_ec2_secrets_attach: Destroying... [id=lochearn-ec2-role01/arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_sns_topic_subscription.lochearn_incident_email01: Destroying... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783]
+aws_ssm_parameter.lochearn_db_user: Destruction complete after 0s
+aws_route.lochearn_private_default_route: Destroying... [id=r-rtb-0a37fa80c3a88b0ac1080289494]
+aws_route.lochearn_public_default_route: Destroying... [id=r-rtb-01853bf1ed3e614571080289494]
+aws_iam_role_policy_attachment.lochearn_ec2_secrets_attach: Destruction complete after 0s
+aws_cloudwatch_metric_alarm.lochearn_db_conn_errors_alarm01: Destroying... [id=lochearn-db-connection-failure]
+aws_secretsmanager_secret_version.lochearn_db_secret_version01: Destruction complete after 0s
+aws_iam_policy.lochearn_observability_policy01: Destroying... [id=arn:aws:iam::853169228749:policy/lochearn-observability-policy01]
+aws_route_table_association.lochearn_public_rta[0]: Destruction complete after 0s
+aws_iam_policy.lochearn_secrets_read_policy01: Destroying... [id=arn:aws:iam::853169228749:policy/lochearn-secrets-read-policy01]
+aws_route_table_association.lochearn_public_rta[1]: Destruction complete after 1s
+aws_sns_topic_subscription.lochearn_incident_email01: Destruction complete after 1s
+aws_route_table_association.lochearn_private_rta[1]: Destruction complete after 1s
+aws_cloudwatch_metric_alarm.lochearn_db_conn_errors_alarm01: Destruction complete after 1s
+aws_iam_policy.lochearn_observability_policy01: Destruction complete after 1s
+aws_sns_topic.lochearn_incident_topic01: Destroying... [id=arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic]
+aws_iam_policy.lochearn_secrets_read_policy01: Destruction complete after 1s
+aws_secretsmanager_secret.lochearn_db_secret01: Destroying... [id=arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv]
+aws_route_table_association.lochearn_private_rta[0]: Destruction complete after 1s
+aws_sns_topic.lochearn_incident_topic01: Destruction complete after 0s
+aws_secretsmanager_secret.lochearn_db_secret01: Destruction complete after 0s
+aws_route.lochearn_public_default_route: Destruction complete after 1s
+aws_route_table.lochearn_public_rt01: Destroying... [id=rtb-01853bf1ed3e61457]
+aws_route.lochearn_private_default_route: Destruction complete after 1s
+aws_nat_gateway.lochearn_nat01: Destroying... [id=nat-0b7d5db602a063904]
+aws_route_table.lochearn_private_rt01: Destroying... [id=rtb-0a37fa80c3a88b0ac]
+aws_route_table.lochearn_private_rt01: Destruction complete after 0s
+aws_route_table.lochearn_public_rt01: Destruction complete after 0s
+aws_instance.lochearn_ec2_01: Still destroying... [id=i-0a39402c9a86d0b04, 00m10s elapsed]
+aws_instance.lochearn_ec2_01: Destruction complete after 11s
+aws_iam_instance_profile.lochearn_instance_profile01: Destroying... [id=lochearn-instance-profile01]
+aws_cloudwatch_log_group.lochearn_app_lg01: Destroying... [id=/lab/lochearn/app]
+aws_db_instance.lochearn_rds01: Destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM]
+aws_cloudwatch_log_group.lochearn_app_lg01: Destruction complete after 0s
+aws_iam_instance_profile.lochearn_instance_profile01: Destruction complete after 0s
+aws_iam_role.lochearn_ec2_role01: Destroying... [id=lochearn-ec2-role01]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 00m10s elapsed]
+aws_iam_role.lochearn_ec2_role01: Destruction complete after 0s
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 00m10s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 00m20s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 00m20s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 00m30s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 00m30s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 00m40s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 00m40s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 00m50s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 00m50s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 01m00s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m00s elapsed]
+aws_nat_gateway.lochearn_nat01: Still destroying... [id=nat-0b7d5db602a063904, 01m10s elapsed]
+aws_nat_gateway.lochearn_nat01: Destruction complete after 1m11s
+aws_internet_gateway.lochearn_igw01: Destroying... [id=igw-00b037604dc8cc49d]
+aws_eip.lochearn_nat_eip01: Destroying... [id=eipalloc-036db2c6d32adf039]
+aws_subnet.lochearn_public_subnets[0]: Destroying... [id=subnet-0af68fdfe99dead83]
+aws_subnet.lochearn_public_subnets[1]: Destroying... [id=subnet-0147b36939830a1c1]
+aws_internet_gateway.lochearn_igw01: Destruction complete after 0s
+aws_subnet.lochearn_public_subnets[0]: Destruction complete after 0s
+aws_subnet.lochearn_public_subnets[1]: Destruction complete after 0s
+aws_eip.lochearn_nat_eip01: Destruction complete after 1s
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m10s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m20s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m30s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m40s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 01m50s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m00s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m10s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m20s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m30s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m40s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 02m50s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m00s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m10s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m20s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m30s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m40s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 03m50s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m00s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m10s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m20s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m30s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m40s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 04m50s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 05m00s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 05m10s elapsed]
+aws_db_instance.lochearn_rds01: Still destroying... [id=db-V4APFEGQC732DJEY3R4CIBRDZM, 05m20s elapsed]
+aws_db_instance.lochearn_rds01: Destruction complete after 5m24s
+aws_db_subnet_group.lochearn_rds_subnet_group01: Destroying... [id=lochearn-rds-subnet-group01]
+aws_security_group.lochearn_rds_sg01: Destroying... [id=sg-02016b076ad871ab9]
+aws_db_subnet_group.lochearn_rds_subnet_group01: Destruction complete after 0s
+aws_subnet.lochearn_private_subnets[0]: Destroying... [id=subnet-04d6763b504cb2250]
+aws_subnet.lochearn_private_subnets[1]: Destroying... [id=subnet-0062715522d3c3eb1]
+aws_subnet.lochearn_private_subnets[1]: Destruction complete after 1s
+aws_subnet.lochearn_private_subnets[0]: Destruction complete after 1s
+aws_security_group.lochearn_rds_sg01: Destruction complete after 1s
+aws_security_group.lochearn_ec2_sg01: Destroying... [id=sg-01c99a1193ff388e7]
+aws_security_group.lochearn_ec2_sg01: Destruction complete after 1s
+aws_vpc.lochearn_vpc01: Destroying... [id=vpc-003919c5b6e3ad6a2]
+aws_vpc.lochearn_vpc01: Destruction complete after 1s
+
+Destroy complete! Resources: 38 destroyed.

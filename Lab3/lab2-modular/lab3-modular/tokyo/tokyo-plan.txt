@@ -1,0 +1,59 @@
+[0m[1mmodule.custom_domain.aws_acm_certificate.lochearn_cf_cert01: Refreshing state... [id=arn:aws:acm:us-east-1:853169228749:certificate/a01aa4c3-0ad8-4ed0-a325-b2f127154340][0m
+[0m[1mmodule.waf.aws_wafv2_web_acl.lochearn_cf_waf01: Refreshing state... [id=32da624c-4923-484c-9d0c-ba1480e6236c][0m
+[0m[1mmodule.security.data.aws_ec2_managed_prefix_list.lochearn_cloudfront_origin_facing_pl01: Reading...[0m[0m
+[0m[1mmodule.tgw.aws_ec2_transit_gateway.this: Refreshing state... [id=tgw-0508640c7fd8aa9df][0m
+[0m[1mmodule.compute.data.aws_ami.lochearn_al2023: Reading...[0m[0m
+[0m[1mmodule.network.aws_vpc.lochearn_vpc01: Refreshing state... [id=vpc-031093fedf5d7d2d6][0m
+[0m[1mmodule.network.aws_eip.lochearn_nat_eip01[0]: Refreshing state... [id=eipalloc-0da449ffbe059de77][0m
+[0m[1mmodule.compute.aws_iam_role.lochearn_ec2_role01: Refreshing state... [id=shinjuku-ec2-role01][0m
+[0m[1mmodule.monitoring.aws_sns_topic.lochearn_alarm_topic01: Refreshing state... [id=arn:aws:sns:ap-northeast-1:853169228749:shinjuku-alarm-topic01][0m
+[0m[1mmodule.compute.aws_iam_role_policy_attachment.lochearn_ssm_core: Refreshing state... [id=shinjuku-ec2-role01-20260315204643959400000001][0m
+[0m[1mmodule.compute.aws_iam_instance_profile.lochearn_ec2_profile01: Refreshing state... [id=shinjuku-ec2-profile01][0m
+[0m[1mmodule.monitoring.aws_sns_topic_subscription.lochearn_alarm_email01[0]: Refreshing state... [id=arn:aws:sns:ap-northeast-1:853169228749:shinjuku-alarm-topic01:d8785885-db17-4b1a-9768-43d5273bccec][0m
+[0m[1mmodule.security.data.aws_ec2_managed_prefix_list.lochearn_cloudfront_origin_facing_pl01: Read complete after 1s [id=pl-58a04531][0m
+[0m[1mmodule.compute.data.aws_ami.lochearn_al2023: Read complete after 1s [id=ami-088b486f20fab3f0e][0m
+[0m[1mmodule.network.aws_subnet.lochearn_private_app_subnets[1]: Refreshing state... [id=subnet-08b4d74cc2752941f][0m
+[0m[1mmodule.network.aws_internet_gateway.lochearn_igw01: Refreshing state... [id=igw-0dae745898144b194][0m
+[0m[1mmodule.security.aws_security_group.lochearn_ec2_sg01: Refreshing state... [id=sg-0337bb963b74bb61e][0m
+[0m[1mmodule.network.aws_subnet.lochearn_private_app_subnets[0]: Refreshing state... [id=subnet-0774db1ba283134b1][0m
+[0m[1mmodule.security.aws_security_group.lochearn_alb_sg01: Refreshing state... [id=sg-008039cd45db95119][0m
+[0m[1mmodule.network.aws_subnet.lochearn_public_subnets[1]: Refreshing state... [id=subnet-06d279423904ffe5d][0m
+[0m[1mmodule.alb.aws_lb_target_group.lochearn_tg01: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-northeast-1:853169228749:targetgroup/shinjuku-tg01/728555db6bb848cb][0m
+[0m[1mmodule.network.aws_subnet.lochearn_private_db_subnets[0]: Refreshing state... [id=subnet-04e5613b47a3e683f][0m
+[0m[1mmodule.security.aws_security_group.lochearn_rds_sg01: Refreshing state... [id=sg-09b12ac225f0c8df3][0m
+[0m[1mmodule.network.aws_subnet.lochearn_public_subnets[0]: Refreshing state... [id=subnet-054df188ca1de8943][0m
+[0m[1mmodule.network.aws_subnet.lochearn_private_db_subnets[1]: Refreshing state... [id=subnet-0520c033fb38cef2b][0m
+[0m[1mmodule.network.aws_route_table.lochearn_public_rt01: Refreshing state... [id=rtb-0ae1b355d57e947aa][0m
+[0m[1mmodule.tgw.aws_ec2_transit_gateway_vpc_attachment.this: Refreshing state... [id=tgw-attach-0b7e736586347fe8d][0m
+[0m[1mmodule.security.aws_vpc_security_group_egress_rule.lochearn_ec2_egress_all: Refreshing state... [id=sgr-0403d2280ea0c885b][0m
+[0m[1mmodule.compute.aws_instance.lochearn_app01: Refreshing state... [id=i-0c1e0b30830781381][0m
+[0m[1mmodule.security.aws_vpc_security_group_egress_rule.lochearn_alb_egress_all: Refreshing state... [id=sgr-0b9f2d84efaf73657][0m
+[0m[1mmodule.security.aws_vpc_security_group_ingress_rule.lochearn_ec2_app_from_alb: Refreshing state... [id=sgr-0dc5280389a07db6d][0m
+[0m[1mmodule.security.aws_vpc_security_group_ingress_rule.lochearn_alb_http_from_cloudfront: Refreshing state... [id=sgr-08f9cdbfe9b46210e][0m
+[0m[1mmodule.security.aws_vpc_security_group_egress_rule.lochearn_rds_egress_all: Refreshing state... [id=sgr-013b3d12e1d24752e][0m
+[0m[1mmodule.security.aws_vpc_security_group_ingress_rule.lochearn_rds_mysql_from_ec2: Refreshing state... [id=sgr-0332c8ea899d0d3df][0m
+[0m[1mmodule.network.aws_db_subnet_group.lochearn_db_subnet_group01: Refreshing state... [id=shinjuku-db-subnet-group01][0m
+[0m[1mmodule.network.aws_nat_gateway.lochearn_natgw01[0]: Refreshing state... [id=nat-09bfef13dad2c489f][0m
+[0m[1mmodule.alb.aws_lb.lochearn_alb01: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-northeast-1:853169228749:loadbalancer/app/shinjuku-alb01/7dd330c58236941c][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_public_rta[0]: Refreshing state... [id=rtbassoc-06e745a73bae67fc5][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_public_rta[1]: Refreshing state... [id=rtbassoc-0330218ccfa59f5f2][0m
+[0m[1mmodule.network.aws_route_table.lochearn_private_db_rt01: Refreshing state... [id=rtb-01cec55badffaba3e][0m
+[0m[1mmodule.network.aws_route_table.lochearn_private_app_rt01: Refreshing state... [id=rtb-04693dad9b91cbbd8][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_private_app_rta[1]: Refreshing state... [id=rtbassoc-004a042f8c362a421][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_private_app_rta[0]: Refreshing state... [id=rtbassoc-007d5055dbfce9ed1][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_private_db_rta[1]: Refreshing state... [id=rtbassoc-047e306b33256d832][0m
+[0m[1mmodule.network.aws_route_table_association.lochearn_private_db_rta[0]: Refreshing state... [id=rtbassoc-00fc4fc1f03270b55][0m
+[0m[1mmodule.monitoring.aws_cloudwatch_metric_alarm.lochearn_alb_5xx_alarm01: Refreshing state... [id=shinjuku-alb-5xx-alarm01][0m
+[0m[1mmodule.cloudfront.aws_cloudfront_distribution.lochearn_cf01: Refreshing state... [id=E2CIYLXYGPKICJ][0m
+[0m[1mmodule.alb.aws_lb_listener.lochearn_http_80: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-northeast-1:853169228749:listener/app/shinjuku-alb01/7dd330c58236941c/84f2c11949cedf0c][0m
+[0m[1mmodule.monitoring.aws_cloudwatch_metric_alarm.lochearn_tg_unhealthy_alarm01: Refreshing state... [id=shinjuku-tg-unhealthy-alarm01][0m
+[0m[1mmodule.database.aws_db_instance.lochearn_rds01: Refreshing state... [id=db-AD7T3AZDBQZTYLZQNVYTMYT32Q][0m
+[0m[1maws_route53_record.app_alias: Refreshing state... [id=Z03793272TL3TG1DPE8DP_app.keyesopendoors.com_A][0m
+[0m[1mmodule.monitoring.aws_cloudwatch_metric_alarm.lochearn_waf_blocked_alarm01: Refreshing state... [id=shinjuku-waf-blocked-alarm01][0m
+[0m[1mmodule.alb.aws_lb_listener_rule.lochearn_cf_header_forward: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-northeast-1:853169228749:listener-rule/app/shinjuku-alb01/7dd330c58236941c/84f2c11949cedf0c/8669acad2f245b14][0m
+[0m[1mmodule.alb.aws_lb_target_group_attachment.lochearn_app01: Refreshing state... [id=arn:aws:elasticloadbalancing:ap-northeast-1:853169228749:targetgroup/shinjuku-tg01/728555db6bb848cb-20260315204716690500000005][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

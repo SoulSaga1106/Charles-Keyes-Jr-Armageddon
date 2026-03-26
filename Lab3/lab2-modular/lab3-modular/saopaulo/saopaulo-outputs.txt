@@ -1,0 +1,10 @@
+saopaulo_alb_dns_name = "liberdade-alb01-2121119695.sa-east-1.elb.amazonaws.com"
+saopaulo_instance_id = "i-0dcb05fffdf652869"
+saopaulo_private_app_subnet_ids = [
+  "subnet-06cef8df0a46dba82",
+  "subnet-06bb7c8ddd73902cc",
+]
+saopaulo_tgw_attachment_id = "tgw-attach-03981f89a27d39762"
+saopaulo_tgw_id = "tgw-0071bee8ed1f0a69f"
+saopaulo_vpc_cidr = "10.52.0.0/16"
+saopaulo_vpc_id = "vpc-04298297a22b39891"

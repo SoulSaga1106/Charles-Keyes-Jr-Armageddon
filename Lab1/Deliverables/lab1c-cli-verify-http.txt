@@ -1,0 +1,40 @@
+DNS=ec2-100-52-215-88.compute-1.amazonaws.com
+=== /health ===
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.7.16
+Date: Sat, 28 Feb 2026 22:30:22 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 3
+Connection: close
+
+OK
+=== /init ===
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.7.16
+Date: Sat, 28 Feb 2026 22:30:23 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 16
+Connection: close
+
+OK: initialized
+=== /add ===
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.7.16
+Date: Sat, 28 Feb 2026 22:30:23 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 33
+Connection: close
+
+OK: inserted 'deliverable_check'
+=== /list ===
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.7.16
+Date: Sat, 28 Feb 2026 22:30:23 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 115
+Connection: close
+
+id	note	created_at
+3	deliverable_check	2026-02-28 22:30:23
+2	hello	2026-02-28 21:26:25
+1	hello	2026-02-28 21:00:04

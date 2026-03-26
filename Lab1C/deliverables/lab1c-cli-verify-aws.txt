@@ -1,0 +1,70 @@
+=== Secret (describe) ===
+{
+    "ARN": "arn:aws:secretsmanager:us-east-1:853169228749:secret:lab/rds/mysql-ZDXPYv",
+    "Name": "lab/rds/mysql",
+    "LastChangedDate": "2026-02-28T14:36:32.376000-05:00",
+    "LastAccessedDate": "2026-02-27T19:00:00-05:00",
+    "VersionIdsToStages": {
+        "terraform-20260228193635852200000005": [
+            "AWSCURRENT"
+        ]
+    },
+    "CreatedDate": "2026-02-28T14:31:08.492000-05:00"
+}
+
+=== Log group ===
+
+=== Alarm ===
+{
+    "MetricAlarms": [
+        {
+            "AlarmName": "lochearn-db-connection-failure",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:853169228749:alarm:lochearn-db-connection-failure",
+            "AlarmDescription": "Alarm when DB connection errors are more than 3 in 5 minutes",
+            "AlarmConfigurationUpdatedTimestamp": "2026-02-28T14:31:09.085000-05:00",
+            "ActionsEnabled": true,
+            "OKActions": [],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-02-28T21:55:42.763+0000\",\"statistic\":\"Sum\",\"period\":300,\"recentDatapoints\":[],\"threshold\":3.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-02-28T21:50:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-02-28T16:55:42.765000-05:00",
+            "MetricName": "DBConnectionErrors",
+            "Namespace": "Lab/lochearn",
+            "Statistic": "Sum",
+            "Dimensions": [],
+            "Period": 300,
+            "EvaluationPeriods": 1,
+            "Threshold": 3.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-02-28T16:55:42.765000-05:00"
+        }
+    ],
+    "CompositeAlarms": []
+}
+
+=== SNS Topics ===
+{
+    "Topics": [
+        {
+            "TopicArn": "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic"
+        }
+    ]
+}
+
+=== SNS Subscriptions ===
+{
+    "Subscriptions": [
+        {
+            "SubscriptionArn": "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic:74c44a06-3d41-493d-b83b-f6d50328a783",
+            "Owner": "853169228749",
+            "Protocol": "email",
+            "Endpoint": "cekdesigns@gmail.com",
+            "TopicArn": "arn:aws:sns:us-east-1:853169228749:lochearn-incident-topic"
+        }
+    ]
+}
